@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f2" />
+  <title>Зубной город</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Зубной город — главная"><span class="brand-mark">✦</span><span>зубной<br><b>город</b></span></a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Город</button>
+        <button class="nav-item" data-page="brush"><span>✧</span> Чистка зубов</button>
+        <button class="nav-item" data-page="food"><span>◉</span> Еда для зубов</button>
+        <button class="nav-item" data-page="story"><span>▣</span> История</button>
+        <button class="nav-item" data-page="lab"><span>⚗</span> Лаборатория</button>
+        <button class="nav-item" data-page="diary"><span>▤</span> Дневник</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="mini-avatar">🦷</div><div><b>Зубной защитник</b><small>Твой игровой профиль</small></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="crumb"><span class="sun-dot">☀</span><span id="greeting">Привет, защитник!</span></div><div class="top-stats"><span class="streak">🔥 <b id="streak">1</b> день</span><span class="points">⭐ <b id="points">0</b></span></div></header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
